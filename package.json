@@ -1,0 +1,25 @@
+{
+  "name": "euipo-api",
+  "version": "0.1.0",
+  "description": "EUIPO API client - European Union Intellectual Property Office interface. Powered by DURY LEGAL.",
+  "keywords": [
+    "euipo",
+    "api",
+    "trademark",
+    "eu",
+    "intellectual-property",
+    "legal-tech",
+    "dury-legal"
+  ],
+  "author": "DURY LEGAL Rechtsanwaelte <info@dury.de> (https://www.dury.de)",
+  "license": "MIT",
+  "homepage": "https://www.dury.de",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DURY-LEGAL/euipo-api.git"
+  },
+  "main": "index.js",
+  "scripts": {
+    "test": "echo 'Tests coming soon'"
+  }
+}
